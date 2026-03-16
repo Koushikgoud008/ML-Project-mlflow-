@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: log_anomaly_detection
+Version: 0.0.1
+Author: Ruthless
+Requires-Dist: fastapi
+Requires-Dist: scikit-learn
+Requires-Dist: pandas
+Requires-Dist: supabase
+Dynamic: author
+Dynamic: requires-dist

@@ -1,0 +1,22 @@
+[ 2026-03-16 10:02:01,086 ] 17 root - INFO - \U0001f680 Starting the full Training Pipeline...
+[ 2026-03-16 10:02:01,086 ] 20 root - INFO - Starting Step 1: Data Ingestion
+[ 2026-03-16 10:02:01,086 ] 21 root - INFO - Entered the Data Ingestion component
+[ 2026-03-16 10:02:01,089 ] 25 root - INFO - Successfully read the raw dataset into a Pandas DataFrame
+[ 2026-03-16 10:02:01,091 ] 34 root - INFO - Initiating Train-Test split
+[ 2026-03-16 10:02:01,095 ] 41 root - INFO - Data Ingestion completed successfully
+[ 2026-03-16 10:02:01,095 ] 25 root - INFO - Starting Step 2: Data Transformation
+[ 2026-03-16 10:02:01,095 ] 82 root - INFO - Reading train and test data
+[ 2026-03-16 10:02:01,111 ] 86 root - INFO - Aggregating raw logs into time windows
+[ 2026-03-16 10:02:01,121 ] 90 root - INFO - Loading the StandardScaler pipeline
+[ 2026-03-16 10:02:01,121 ] 95 root - INFO - Applying Standard Scaling to training and testing data
+[ 2026-03-16 10:02:01,125 ] 107 root - INFO - Saving preprocessing object to artifacts
+[ 2026-03-16 10:02:01,126 ] 16 root - INFO - Successfully saved object to artifacts\preprocessor.pkl
+[ 2026-03-16 10:02:01,128 ] 117 root - INFO - Data Transformation complete.
+[ 2026-03-16 10:02:01,128 ] 33 root - INFO - Starting Step 3: Model Training
+[ 2026-03-16 10:02:01,128 ] 21 root - INFO - Loading transformed training data
+[ 2026-03-16 10:02:01,130 ] 25 root - INFO - Initializing Isolation Forest Model
+[ 2026-03-16 10:02:01,130 ] 29 root - INFO - Training the model on the numerical features
+[ 2026-03-16 10:02:01,195 ] 33 root - INFO - Saving the trained model to artifacts\model.pkl
+[ 2026-03-16 10:02:01,198 ] 16 root - INFO - Successfully saved object to artifacts\model.pkl
+[ 2026-03-16 10:02:01,198 ] 40 root - INFO - Model training completed successfully.
+[ 2026-03-16 10:02:01,198 ] 39 root - INFO - \u2705 Training Pipeline Completed Successfully!

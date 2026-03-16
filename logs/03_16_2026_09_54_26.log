@@ -1,0 +1,4 @@
+[ 2026-03-16 09:54:27,479 ] 21 root - INFO - Entered the Data Ingestion component
+[ 2026-03-16 09:54:27,491 ] 25 root - INFO - Successfully read the raw dataset into a Pandas DataFrame
+[ 2026-03-16 09:54:27,493 ] 34 root - INFO - Initiating Train-Test split
+[ 2026-03-16 09:54:27,500 ] 41 root - INFO - Data Ingestion completed successfully

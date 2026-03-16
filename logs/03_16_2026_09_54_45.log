@@ -1,0 +1,7 @@
+[ 2026-03-16 09:54:45,842 ] 82 root - INFO - Reading train and test data
+[ 2026-03-16 09:54:45,857 ] 86 root - INFO - Aggregating raw logs into time windows
+[ 2026-03-16 09:54:45,871 ] 90 root - INFO - Loading the StandardScaler pipeline
+[ 2026-03-16 09:54:45,871 ] 95 root - INFO - Applying Standard Scaling to training and testing data
+[ 2026-03-16 09:54:45,876 ] 107 root - INFO - Saving preprocessing object to artifacts
+[ 2026-03-16 09:54:45,876 ] 18 root - INFO - Successfully saved object to artifacts\preprocessor.pkl
+[ 2026-03-16 09:54:45,879 ] 117 root - INFO - Data Transformation complete.

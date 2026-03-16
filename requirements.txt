@@ -1,0 +1,13 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+Flask
+catboost
+fastapi
+pydantic
+streamlit
+supabase
+python-dotenv
+mlflow==2.10.2

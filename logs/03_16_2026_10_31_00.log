@@ -1,0 +1,3 @@
+[ 2026-03-16 10:31:57,089 ] 45 root - INFO - Received new log metrics for prediction.
+[ 2026-03-16 10:32:03,597 ] 1025 httpx - INFO - HTTP Request: POST https://lrbhfpwovleabwzchtas.supabase.co/rest/v1/predictions "HTTP/2 201 Created"
+[ 2026-03-16 10:32:03,599 ] 90 root - INFO - Successfully logged prediction to Supabase.

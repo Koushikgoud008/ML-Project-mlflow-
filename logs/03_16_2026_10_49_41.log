@@ -1,0 +1,7 @@
+[ 2026-03-16 10:49:41,558 ] 23 root - INFO - Loading transformed training data
+[ 2026-03-16 10:49:42,977 ] 35 root - INFO - Initializing Isolation Forest Model
+[ 2026-03-16 10:49:42,977 ] 41 root - INFO - Training the model on the numerical features
+[ 2026-03-16 10:49:48,219 ] 52 root - INFO - Successfully logged parameters and model to MLflow
+[ 2026-03-16 10:49:48,225 ] 56 root - INFO - Saving the local trained model to artifacts\model.pkl
+[ 2026-03-16 10:49:48,228 ] 16 root - INFO - Successfully saved object to artifacts\model.pkl
+[ 2026-03-16 10:49:48,228 ] 62 root - INFO - Model training completed successfully.
