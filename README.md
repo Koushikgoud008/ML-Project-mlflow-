@@ -61,10 +61,13 @@ ML_PROJECT/
 
 1. Environment Setup
     Clone the repository and navigate to the project directory:
-    ```git clone <your-repo-link>
-cd ML_Project```
-    Create and activate a virtual environment:
+    ```text 
+    git clone <your-repo-link> 
+    cd ML_Project 
     ```
+
+    Create and activate a virtual environment:
+    ```text
     # Windows
     python -m venv venv
     venv\Scripts\activate
@@ -72,19 +75,21 @@ cd ML_Project```
     # macOS/Linux
     python3 -m venv venv
     source venv/bin/activate
+
     ```
 
 2. Install Dependencies
     Install all required packages and the local src package in editable mode:
 
-    ```
+    ```text
     pip install -r requirements.txt
     pip install -e .
     ```
 3. Database Configuration (Supabase)
     Create a new project in Supabase and run the following SQL in the Supabase SQL Editor to create the necessary tables:
 
-    ``` CREATE TABLE logs (
+    ```text 
+    CREATE TABLE logs (
     id SERIAL PRIMARY KEY,
     timestamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
     level VARCHAR(10),
@@ -100,7 +105,8 @@ cd ML_Project```
         is_anomaly BOOLEAN,
         root_cause TEXT,
         suggested_fix TEXT
-    ); ```
+    ); 
+    ```
 
 ## 🚀 Execution Guide
 Follow these steps to run the complete end-to-end system. You will need multiple terminal windows open for the backend, frontend, and MLflow.
